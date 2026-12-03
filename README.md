@@ -16,7 +16,7 @@ HyperOS 全局音效增强。基于 LSPosed，接管系统「音质音效」，�
 - HyperOS 系统自带「音质音效」（com.miui.misound）
 
 ## 安装
-1. 在 Releases 下载 `澄音模块-vX.zip`，刷入后重启
+1. 在 Releases 下载 `Chengyin-module-vX.zip`（澄音模块），刷入后重启
 2. 打开 LSPosed，启用 Chengyin，作用域勾选：设置、系统界面、音质音效
 3. 再重启一次
 
