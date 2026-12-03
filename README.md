@@ -79,6 +79,12 @@
 
 ---
 
+## 下载
+- GitHub：https://github.com/lbao39913-png/Chengyin/releases
+- LSPosed 模块仓库：在 LSPosed 管理器「仓库」中搜索 Chengyin
+
+---
+
 ## 环境要求
 - Root：KernelSU / Magisk / APatch 任选其一
 - LSPosed
@@ -88,7 +94,7 @@
 
 ## 安装
 
-1. 在 [Releases](../../releases) 下载最新的 `Chengyin-module-vX.zip`（澄音模块）
+1. 在 [Releases](https://github.com/lbao39913-png/Chengyin/releases) 下载最新的 `Chengyin-module-vX.zip`（澄音模块）
 2. 在 KernelSU / Magisk / APatch 中刷入模块，**重启手机**
 3. 打开 LSPosed → 模块 → 启用 **Chengyin**，作用域勾选：
    - 设置（com.android.settings）
@@ -97,6 +103,9 @@
    - 不要勾选「系统框架」
 4. **再重启一次**
 5. 打开 设置 → 首页澄音卡片，或进入「音质音效」，开始调音
+
+### 从旧版（0.9.19 及以前）升级
+0.9.20 起包名改为 `io.github.lbao39913_png.chengyin`。直接刷入新模块即可，安装时会自动迁移音效设置并卸载旧版；之后在 LSPosed 重新启用 Chengyin、勾选作用域，再重启。
 
 ### 更新
 - 只更新 App：直接安装新的 `Chengyin-x.y.z.apk`，然后重启手机
