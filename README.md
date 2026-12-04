@@ -4,7 +4,7 @@
 
 作者：阳光（原创代码，QQ 2484335691）｜UI 参考：酷安 @老颜吖
 
-![澄音预览](images/preview.png)
+![澄音预览](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview.png)
 
 ---
 
