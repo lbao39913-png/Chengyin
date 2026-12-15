@@ -6,7 +6,7 @@
 
 当前版本：**0.9.47**（新增：自定义卡片头像与名称、新版本提示）
 
-![澄音预览](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-1.png)
+<p align="center"><img src="https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/main.png" width="360" alt="澄音实机截图"></p>
 
 ![澄音功能](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-2.png)
 
