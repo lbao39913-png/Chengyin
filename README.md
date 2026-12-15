@@ -49,6 +49,8 @@
 - **卡片名称**：自定义卡片标题，最多 16 个字，附带常用名称快捷选择，可恢复默认「Chengyin」
 - **更新提示**：打开澄音时自动检查 GitHub 上的新版本；有新版本时，设置首页卡片会显示红色「有新版本」
 
+![内置头像图案](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/avatar-presets.png)
+
 ![卡片头像](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-custom-1.png)
 
 ![卡片名称](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-custom-2.png)
