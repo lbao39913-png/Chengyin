@@ -4,6 +4,8 @@
 
 作者：阳光（原创代码，QQ 2484335691）｜UI 参考：酷安 @老颜吖
 
+当前版本：**0.9.47**（新增：自定义卡片头像与名称、新版本提示）
+
 ![澄音预览](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-1.png)
 
 ![澄音功能](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-2.png)
@@ -38,8 +40,20 @@
 - 单击开关澄音，长按弹出场景面板：原声 / 听歌 / 视频 / 游戏
 
 ### ⚙️ 设置首页卡片
-- **澄音卡片**：显示当前预设和开启状态，带线条波形，点击直接打开澄音
+- **澄音卡片**：显示当前预设和开启状态，带线条波形，点击直接打开澄音；头像和名称可自定义（见下方「自定义卡片」）
 - **本机信息卡片**：机型、系统版本、运行内存、存储空间，搭配锁屏壁纸缩略图，点击进入「我的设备」
+
+### 🎨 自定义卡片
+在澄音右上角面板 →「设置首页卡片」里调整：
+- **卡片头像**：8 款内置图案（苹果 黑 / 白 / 银、澄音、声波、耳机、音符、圆点），也可以从相册选一张，随时恢复默认
+- **卡片名称**：自定义卡片标题，最多 16 个字，附带常用名称快捷选择，可恢复默认「Chengyin」
+- **更新提示**：打开澄音时自动检查 GitHub 上的新版本；有新版本时，设置首页卡片会显示红色「有新版本」
+
+![卡片头像](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-custom-1.png)
+
+![卡片名称](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-custom-2.png)
+
+![设置首页卡片](https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/preview-custom-3.png)
 
 ### 🔊 接管系统「音质音效」
 - 系统里所有进入「音质音效」的入口（设置 → 声音与振动 → 音质音效 等）都会打开澄音
@@ -110,7 +124,8 @@
 0.9.20 起包名改为 `io.github.lbao39913_png.chengyin`。直接刷入新模块即可，安装时会自动迁移音效设置并卸载旧版；之后在 LSPosed 重新启用 Chengyin、勾选作用域，再重启。
 
 ### 更新
-- 只更新 App：直接安装新的 `Chengyin-x.y.z.apk`，然后重启手机
+- 只更新 App：直接安装新的 `Chengyin-x.y.z.apk`（可覆盖安装 0.9.4x），然后重启「设置」或重启手机
+- 0.9.44 起澄音会自动检查新版本；更早的版本需要手动安装一次新版，之后才有更新提示
 - 模块有更新时：刷入新的模块 zip 后重启
 
 ### 卸载
