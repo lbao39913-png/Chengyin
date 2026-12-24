@@ -2,6 +2,13 @@
 
 接管小米 / HyperOS 系统「音质音效」，换成澄音全局音效：十段均衡、预设曲线、设置首页卡片、锁屏玻璃音乐卡与全屏歌词。禁用模块即恢复系统原版。
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/v190-settings.jpg" width="240" alt="设置首页卡片">
+<img src="https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/v190-home.jpg" width="240" alt="澄音全局音效">
+<img src="https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/v190-eq.jpg" width="240" alt="自定义 EQ">
+<img src="https://raw.githubusercontent.com/lbao39913-png/Chengyin/main/images/v190-lock.jpg" width="240" alt="锁屏玻璃音乐卡">
+</p>
+
 ## 安装（LSPosed）
 
 1. 在 Releases 下载最新版 `CHENGYin-1.9.0.apk` 并安装。
